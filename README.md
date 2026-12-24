@@ -1,3 +1,25 @@
+# Saathi — Hinglish Voice Assistant for Pharma Reps
+
+Demo: https://www.youtube.com/watch?v=eR5IQPjMrWI
+
+Saathi turns a pharma medical representative's phone call after a doctor visit into a structured visit report for managers. Reps speak naturally in Hinglish over a normal phone call, without an app or login.
+
+It matches doctor, product and chemist names against company master data, asks clarifying questions instead of guessing, reads the report back, and saves only confirmed information. Stock outs and promises become manager tasks, with briefing calls before the next visit.
+
+## Result
+In recorded call testing, 157 of 166 extracted fields were correct.
+
+## Honest status
+Solo built hackathon project. Not completely production ready and no confirmed real pilot yet.
+
+## Key design decision
+The first version was one giant non isolated system, which made tracing errors and getting the right response hard. I redesigned it using Bolna's graph agent framework with isolated nodes and explicit transitions.
+
+## Stack
+Bolna voice agent, FastAPI, SQLAlchemy, PostgreSQL, Next.js dashboard, confidence based entity resolution, call tracing and tests.
+
+---
+
 # Saathi platform
 
 The medical rep's memory, on any phone. A pharma company signs up, uploads its reps,
